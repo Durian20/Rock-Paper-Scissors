@@ -62,6 +62,20 @@ function playGame()
         const humanSelection = getHumanChoice()
         playRound(humanSelection, computerSelection)
     }
+
+    if (humanScore > computerScore)
+    {
+        console.log("Congratulations!, You win!")
+    }
+
+    else if (humanScore < computerScore)
+    {
+        console.log("You lost! Better luck next time!")
+    }
+
+    else {
+        console.log("It looks like it's a tie!")
+    }
 }
 
 console.log(playGame())
